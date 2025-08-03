@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shaik Arifa - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <p>Web Developer | Student | Tech Enthusiast</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm <strong>Shaik Arifa</strong>, a passionate beginner web developer learning PHP, HTML, CSS, and JavaScript. I enjoy building websites and continuously improving my skills.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills & Interests</h2>
+    <ul>
+      <li>HTML, CSS, PHP</li>
+      <li>Web Design</li>
+      <li>Problem Solving</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Portfolio Website</h3>
+      <p>This very website! Built using HTML, CSS, PHP and deployed locally.</p>
+      <a href="#">View Project</a>
+    </div>
+    <div class="project">
+      <h3>Coming Soon</h3>
+      <p>More projects will be added as I build them.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: shaikarifa5825@gmail.com</p>
+    <p>
+      <a href="https://github.com/shaikarifa-stack" target="_blank">GitHub</a> |
+      <a href="https://linkedin.com/in/arifashaik" target="_blank">LinkedIn</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; <?php echo date("Y"); ?> Your Name</p>
+  </footer>
+</body>
+</html>
